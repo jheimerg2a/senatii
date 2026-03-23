@@ -1,0 +1,26 @@
+<nav class="navbar">
+  <div class="navbar__container">
+
+    <!-- LOGO -->
+    <a href="#" class="navbar__logo">
+      <span class="navbar__logo-icon">⚡</span>
+      <span class="navbar__logo-text">Xurya</span>
+    </a>
+
+    <!-- LINKS -->
+    <ul class="navbar__links">
+      @for (link of navLinks; track link.label) {
+        <li>
+          <a [href]="link.href" class="navbar__link">{{ link.label }}</a>
+        </li>
+      }
+    </ul>
+
+    <!-- BOTONES -->
+    <div class="navbar__actions">
+      <a href="#" class="btn-outline">Log In</a>
+      <a href="#" class="btn-primary">Get in touch</a>
+    </div>
+
+  </div>
+</nav>

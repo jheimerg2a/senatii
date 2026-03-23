@@ -1,0 +1,90 @@
+.trust {
+  padding: 80px 20px;
+  background: #f5f5f5;
+}
+
+.trust__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* IZQUIERDA */
+.trust__left {
+  flex: 1;
+}
+
+.trust__title {
+  font-size: 2.5rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #222;
+}
+
+.highlight {
+  color: #8a8f95;
+  font-weight: 400;
+}
+
+/* DERECHA */
+.trust__right {
+  flex: 1;
+}
+
+.trust__desc {
+  color: #6f7680;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 420px;
+}
+
+/* ───────── LOGOS ───────── */
+.trust__brands {
+  margin-top: 50px;
+
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* CÍRCULO */
+.trust__brand-card {
+  width: 150px;
+  height: 150px;
+
+  background: #eaeaea;
+  border-radius: 50%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* ICONO */
+.trust__brand-icon {
+  font-size: 1.5rem;
+}
+
+/* TEXTO */
+.trust__brand-name {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+/* 🔥 HOVER PRO */
+.trust__brand-card:hover {
+  background: #ffffff;
+  transform: translateY(-6px) scale(1.03);
+
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+

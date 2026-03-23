@@ -1,0 +1,24 @@
+<section class="features">
+  <div class="features__container">
+
+    <!-- TÍTULO -->
+    <div class="features__header">
+      <h2 class="features__title">
+        We offer quality,
+        <span class="highlight"> with the best materials and service</span>
+      </h2>
+    </div>
+
+    <!-- GRID DE CARDS -->
+    <div class="features__grid">
+      @for (feature of features; track feature.title) {
+        <div class="features__card">
+          <div class="features__icon">{{ feature.icon }}</div>
+          <h3 class="features__card-title">{{ feature.title }}</h3>
+          <p class="features__card-desc">{{ feature.desc }}</p>
+        </div>
+      }
+    </div>
+
+  </div>
+</section>

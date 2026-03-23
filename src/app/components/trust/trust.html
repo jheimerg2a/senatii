@@ -1,0 +1,33 @@
+<section class="trust">
+  <div class="trust__container">
+
+    <!-- IZQUIERDA -->
+    <div class="trust__left">
+      <h2 class="trust__title">
+        Focusing on quality,
+        <span class="highlight"> we maintain customer trust</span>
+      </h2>
+    </div>
+
+    <!-- DERECHA -->
+    <div class="trust__right">
+      <p class="trust__desc">
+        We ensure that every installation we build has strict quality
+        checks. Sustainable solutions for an environmentally friendly
+        and renewable future.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- LOGOS -->
+  <div class="trust__brands">
+    @for (brand of brands; track brand.name) {
+      <div class="trust__brand-card">
+        <span class="trust__brand-icon">{{ brand.icon }}</span>
+        <span class="trust__brand-name">{{ brand.name }}</span>
+      </div>
+    }
+  </div>
+
+</section>
